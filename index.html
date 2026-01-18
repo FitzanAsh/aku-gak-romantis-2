@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untukmu ❤️</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Audio Player (Hidden) -->
+    <audio id="bg-music" loop>
+        <source src="assets/song.MP3" type="audio/mpeg">
+        Browser kamu tidak mendukung audio elemen.
+    </audio>
+
+    <!-- Countdown Sound (Soft Chime) -->
+    <audio id="countdown-beep" preload="auto">
+        <source src="https://www.soundjay.com/buttons/beep-07.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Background Overlay for smooth transitions -->
+    <div id="bg-overlay"></div>
+
+    <!-- Screen 1: Envelope -->
+    <div id="start-screen" class="screen active">
+        <div class="envelope-container" id="start-btn">
+            <div class="envelope-wrapper">
+                <!-- Letter -->
+                <div class="letter">
+                    <p>Untukmu ❤️</p>
+                </div>
+                <!-- Envelope Body -->
+                <div class="envelope-body"></div>
+                <!-- Flap -->
+                <div class="envelope-flap"></div>
+            </div>
+            <p class="click-hint">BUKA</p>
+        </div>
+    </div>
+
+    <!-- Screen 2: Countdown -->
+    <div id="countdown-screen" class="screen">
+        <div class="countdown-circle">
+            <span id="countdown-text">3</span>
+        </div>
+    </div>
+
+    <!-- Screen 3: Main Content (Lyrics) -->
+    <div id="main-content" class="screen">
+        <div class="hearts-container" id="hearts-container"></div>
+
+        <!-- Container for Dynamic Visuals (Images, Frames) -->
+        <div id="visuals-container"></div>
+
+        <div id="lyrics-container" class="glass">
+            <p id="lyric-text">...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
