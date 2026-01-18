@@ -207,7 +207,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (!transientPhoto) {
                     transientPhoto = document.createElement('img');
                     transientPhoto.id = 'transient-photo';
-                    transientPhoto.src = 'assets/windy1.jpg'; // Reusing foto1 as requested
+                    transientPhoto.src = 'assets/windy3.jpg'; // Reusing foto1 as requested
                     transientPhoto.className = 'transient-photo';
                     document.getElementById('visuals-container').appendChild(transientPhoto);
                     // Force reflow
